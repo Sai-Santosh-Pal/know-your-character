@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Know your character!</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script defer src="face-api.min.js"></script>
+    <script defer src="index.js"></script>
 </head>
 <body>
     <div class="container h-[100vh] w-full flex flex-col items-center justify-center">
@@ -14,8 +16,9 @@
         </div>
         <div class="mt-10 flex items-center flex-col justify-center">
             <div class="camera-area h-100 w-100 border-1 rounded-xl">
+                <video id="video" class="w-100 h-100" autoplay></video>
             </div>
-            <button class="search-btn px-7 py-3 bg-black text-white mt-5 cursor-pointer">search!</button>
+            <button onclick="startCamera()" class="search-btn px-7 py-3 bg-black text-white mt-5 cursor-pointer">search!</button>
         </div>
     </div>
 </body>
