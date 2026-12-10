@@ -29,11 +29,11 @@
                     </div>
                     <video id="video" class="hidden w-150 h-150" autoplay></video>
                 </div>
-                <button onclick="startCamera()" class="search-btn px-7 py-3 bg-black text-white mt-5 cursor-pointer">search!</button>
+                <button id="search" onclick="startSearch()" disabled class="search-btn px-7 py-3 bg-black/30 text-white/80 mt-5">search!</button>
             </div>
-            <div class="info border-1 border-black/50 rounded-xl h-50 p-8 w-100">
-                <div class="title text-xl font-bold">Dr. Doom</div>
-                <div class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique nisi dolorem fugiat unde itaque facilis consequuntur hic officia quo alias?</div>
+            <div id="info" class="info hidden border-1 border-black/50 rounded-xl h-50 p-8 w-100">
+                <div id="title" class="title text-xl font-bold">Searching...</div>
+                <div id="description" class="description">searching through movies, TV shows, series, dramas...</div>
             </div>
         </div>
     </div>
